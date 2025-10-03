@@ -1,0 +1,29 @@
+header {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1em;
+}
+
+main {
+    /* border: 1px solid red; */
+    margin: 1rem 0;
+    padding: 1rem;
+}
+
+table {
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #b4b4b4;
+}
+
+th, td {
+    padding: 0.5rem 1rem;
+    border: 1px solid black
+}
+
+tbody tr:nth-child(even) {
+  background-color: #e2e2e2;
+}
